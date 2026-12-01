@@ -50,3 +50,21 @@ a:visited{
 a:hover{
     color: blue;
 }
+
+#contactForm{
+    margin: 0 auto;
+    padding: 5px;
+    background-color: rgb(178, 210, 211);
+    border: solid 2px rgb(31, 31, 104);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    font-size: 1.75rem;
+}
+
+form label{
+    padding: 5px;
+}
