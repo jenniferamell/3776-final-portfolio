@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(191, 221, 221);
+}
+
+.navBar{
+    list-style: none;
+    margin: 0 auto;
+    padding: 0px;
+    background-color: rgb(178, 210, 211);
+    border: solid 2px rgb(31, 31, 104);
+    width: fit-content;
+}
+
+.navBar li{
+    display: inline;
+    margin: 2px 2px;
+    padding: 5px 5px 5px 5px;
+    font-size: 40px;
+}
+
+header{
+    font-size: 30px;
+    text-align: center;
+    margin: 20px;
+}
+
+img{
+    width: 200px;
+    height: 250px;
+    float: left;
+    padding: 10px;
+}
+
+p{
+    font-size: 20px;
+    padding: 10px;
+    margin: 20px;
+}
