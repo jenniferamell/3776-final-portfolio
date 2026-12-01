@@ -5,34 +5,48 @@ body{
 .navBar{
     list-style: none;
     margin: 0 auto;
-    padding: 0px;
+    padding: 5px;
     background-color: rgb(178, 210, 211);
     border: solid 2px rgb(31, 31, 104);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     width: fit-content;
+    max-width: 100%;
 }
 
 .navBar li{
     display: inline;
-    margin: 2px 2px;
-    padding: 5px 5px 5px 5px;
-    font-size: 40px;
+    margin: 2px;
+    padding: 8px 12px;
+    font-size: 1.75rem;
 }
 
-header{
-    font-size: 30px;
+
+h1{
+    font-size: 2rem;
     text-align: center;
     margin: 20px;
 }
 
 img{
-    width: 200px;
-    height: 250px;
+    max-width: 100%;
+    height: 200px;
+    display: block;
     float: left;
     padding: 10px;
 }
 
 p{
-    font-size: 20px;
+    font-size: 1.70rem;
     padding: 10px;
     margin: 20px;
+}
+
+a:visited{
+    color: rgb(141, 55, 253);
+}
+
+a:hover{
+    color: blue;
 }
