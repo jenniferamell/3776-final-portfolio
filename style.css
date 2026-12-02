@@ -37,18 +37,12 @@ img{
     padding: 10px;
 }
 
-p{
-    font-size: 1.70rem;
-    padding: 10px;
-    margin: 20px;
-}
-
 a:visited{
     color: rgb(141, 55, 253);
 }
 
 a:hover{
-    color: blue;
+    color: rgb(5, 5, 150);
 }
 
 #contactForm{
@@ -67,4 +61,22 @@ a:hover{
 
 form label{
     padding: 5px;
+}
+
+#spacing{
+    padding: 3px;
+}
+
+.information{
+    text-align: center;
+    font-size: 2.5rem;
+    padding: 2px;
+    margin: auto;
+    max-width: 60%;
+}
+
+.information ul{
+    list-style-position: inside;
+    display: grid;
+    gap: 1px;
 }
