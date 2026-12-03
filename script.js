@@ -6,3 +6,4 @@ document.getElementById('contactForm').addEventListener('submit', (e)=>{
     verification.textContent = valid ?'Successfully sent!' : 'Please recheck your fields.';
     if (valid) e.target.reset();
 });
+
