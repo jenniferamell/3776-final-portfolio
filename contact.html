@@ -20,18 +20,21 @@
     </header>
     <main>
         <h1>Contact</h1>
-        <form id="contactForm" aria-live="polite">
-            <label for="Name">Name</label>
-            <input type="text" id="name" required>
-            <label for="userEmail">Email</label>
-            <input type="email" id="userEmail" required>
-            <label for="message">Message</label>
-            <textarea id="userMessage" rows="4" required></textarea>
-            <div id="spacing">
+        <form id="contactForm" aria-live="polite" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="userEmail">Email</label>
+        <input type="email" id="userEmail" name="userEmail" required>
+
+        <label for="userMessage">Message</label>
+        <textarea id="userMessage" name="userMessage" rows="4" required></textarea>
+
+        <div id="spacing">
             <button type="submit">Send</button>
-            <p id="verification"></p>
-            </div>
-        </form>
+        </div>
+    </form>
+    <p id="verification"></p>
     </main>
 </body>
 </html>

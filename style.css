@@ -106,6 +106,8 @@ form label{
     float: none;
     margin: 0;
     border: solid 2px;
+    width: 25rem;
+    height: 25rem;
 }
 
 .circle{
@@ -120,4 +122,11 @@ form label{
 
 .circle.isVisible{
     opacity: 1;
+}
+
+#verification{
+    display: flex;
+    margin: 2px auto;
+    font-size: 1.75rem;
+    max-width: 70%;
 }
